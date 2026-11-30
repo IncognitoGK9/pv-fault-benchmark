@@ -190,7 +190,3 @@ Five scripts answer the reviewers' comments. All use the binary scheme with SMOT
 | `review_r1_irradiance.py <meteorological csv>` | Irradiance during each benchmark episode, from the companion file `dt1_solar_and_meteorological_measurement.csv`. Used only to document conditions; no classifier uses it | `results/review_r1/checks/C5_irradiance_by_episode.csv` |
 
 `bash start_review_r1.sh` runs the first four in order (about 1 hour on a laptop with 6 jobs). Each output folder has a `SUMMARY.txt`.
-
-### Platform sensitivity
-
-The results in `results/review_r1/` were produced on macOS (arm64), like every other result in this repository. `results/review_r1_cloud_check/` holds the same analyses run with the same code, seeds and library versions on Linux (x86-64). Runs with fixed hyperparameters agree to the third decimal for six of the seven classifiers. The nested searches do not: near-ties between configurations in the inner loop are decided by the last digits of the inner scores, so different configurations are selected in many folds, fold-mean accuracy differs by up to 0.018 (original folds) and 0.045 (two-class folds), and the order among the leading classifiers changes. The outcomes of all statistical tests are the same on both platforms. `python review_r1_compare.py` lists the differences.

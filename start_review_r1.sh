@@ -3,10 +3,8 @@
 # revision (R1), with the clean environment built by run_all.sh (~/.venvs/pv-fault).
 # Keep the Mac plugged in and the lid open. About 1 to 2 hours with 6 jobs.
 #
-# Results go to results/review_r1/ (the results used in the R1 manuscript). Finished
-# model-fold tasks are skipped, so delete that folder first for a full re-run. Compare with
-# the Linux run in results/review_r1_cloud_check/:
-#     python review_r1_compare.py
+# Results go to results/review_r1/. Finished model-fold tasks are skipped, so delete
+# that folder first for a full re-run.
 # Progress:  tail -f results/logs/review_r1.out
 #
 # Optional: the full-record evaluation needs the raw file
