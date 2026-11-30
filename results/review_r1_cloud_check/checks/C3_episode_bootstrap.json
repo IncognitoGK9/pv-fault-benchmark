@@ -1,0 +1,2760 @@
+{
+ "nested_main_draw15": {
+  "per_model": {
+   "LogisticRegression": {
+    "accuracy": 0.860897435897436,
+    "accuracy_ci95": [
+     0.7810897435897436,
+     0.9302415865384616
+    ],
+    "mcc": 0.6837391502829215,
+    "mcc_ci95": [
+     0.4976249880002284,
+     0.84475150957529
+    ]
+   },
+   "kNN": {
+    "accuracy": 0.8035256410256411,
+    "accuracy_ci95": [
+     0.7183942307692307,
+     0.8801129807692307
+    ],
+    "mcc": 0.5636569836688853,
+    "mcc_ci95": [
+     0.35940884075834384,
+     0.7419999220324235
+    ]
+   },
+   "DecisionTree": {
+    "accuracy": 0.8675641025641025,
+    "accuracy_ci95": [
+     0.7965376602564103,
+     0.9301923076923077
+    ],
+    "mcc": 0.6962502578945929,
+    "mcc_ci95": [
+     0.5229321734046557,
+     0.8447200495900568
+    ]
+   },
+   "SVM": {
+    "accuracy": 0.8198878205128205,
+    "accuracy_ci95": [
+     0.7280745192307693,
+     0.904296875
+    ],
+    "mcc": 0.5857897484255602,
+    "mcc_ci95": [
+     0.3631609559662913,
+     0.7856613179980793
+    ]
+   },
+   "MLP": {
+    "accuracy": 0.8018108974358974,
+    "accuracy_ci95": [
+     0.6926750801282051,
+     0.8994883814102564
+    ],
+    "mcc": 0.5590110186106132,
+    "mcc_ci95": [
+     0.3252683153667198,
+     0.7780074333361731
+    ]
+   },
+   "RandomForest": {
+    "accuracy": 0.8650641025641026,
+    "accuracy_ci95": [
+     0.7835857371794871,
+     0.9364907852564103
+    ],
+    "mcc": 0.6865607744572012,
+    "mcc_ci95": [
+     0.4886433996235789,
+     0.8571433983660092
+    ]
+   },
+   "XGBoost": {
+    "accuracy": 0.8584134615384615,
+    "accuracy_ci95": [
+     0.7774194711538461,
+     0.9285921474358974
+    ],
+    "mcc": 0.6739663045236878,
+    "mcc_ci95": [
+     0.4828010193948085,
+     0.8385068722621174
+    ]
+   }
+  },
+  "pairwise": [
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "accuracy",
+    "diff": 0.05737179487179489,
+    "ci95": [
+     0.016168669871794807,
+     0.10381530448717953
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "mcc",
+    "diff": 0.12008216661403626,
+    "ci95": [
+     0.037110804502347904,
+     0.21533754493601628
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.006666666666666599,
+    "ci95": [
+     -0.08399118589743594,
+     0.06203806089743587
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.012511107611671402,
+    "ci95": [
+     -0.17372454478383645,
+     0.1370068799539113
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.04100961538461545,
+    "ci95": [
+     0.004503205128205123,
+     0.08812580128205127
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.09794940185736134,
+    "ci95": [
+     0.010977421266036692,
+     0.21884478532508692
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.05908653846153855,
+    "ci95": [
+     -0.0390873397435897,
+     0.16091466346153843
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.12472813167230834,
+    "ci95": [
+     -0.06926992398985449,
+     0.30786278618237717
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.004166666666666652,
+    "ci95": [
+     -0.0721514423076923,
+     0.060176282051282115
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.002821624174279669,
+    "ci95": [
+     -0.1416152312633964,
+     0.13562026905662564
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.0024839743589744057,
+    "ci95": [
+     -0.06367147435897438,
+     0.07062700320512823
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.009772845759233761,
+    "ci95": [
+     -0.128289902392895,
+     0.1544617221009463
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.06403846153846149,
+    "ci95": [
+     -0.13233974358974354,
+     0.0003221153846153585
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.13259327422570766,
+    "ci95": [
+     -0.2912231983717611,
+     0.006489308851876216
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.01636217948717944,
+    "ci95": [
+     -0.08476001602564105,
+     0.05168389423076931
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": -0.022132764756674916,
+    "ci95": [
+     -0.16663592954778808,
+     0.13143538168607616
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.0017147435897436614,
+    "ci95": [
+     -0.06551562500000008,
+     0.06915144230769221
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.0046459650582720835,
+    "ci95": [
+     -0.1283595626856724,
+     0.12012645355617232
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.06153846153846154,
+    "ci95": [
+     -0.10373517628205128,
+     -0.023765624999999953
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.12290379078831593,
+    "ci95": [
+     -0.2114357525098729,
+     -0.04371913294876379
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.054887820512820484,
+    "ci95": [
+     -0.10291666666666666,
+     -0.00940344551282061
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.1103093208548025,
+    "ci95": [
+     -0.2248796036011089,
+     -0.0011730291923678056
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.04767628205128205,
+    "ci95": [
+     -0.04082091346153839,
+     0.1426009615384615
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.11046050946903274,
+    "ci95": [
+     -0.08596266063104474,
+     0.3217100646245048
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.06575320512820515,
+    "ci95": [
+     0.005576121794871756,
+     0.13929887820512812
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.13723923928397974,
+    "ci95": [
+     0.007056384753613,
+     0.29239741075017095
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": 0.0024999999999999467,
+    "ci95": [
+     -0.04043389423076923,
+     0.055626602564102574
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": 0.009689483437391733,
+    "ci95": [
+     -0.09005160442233076,
+     0.1386614415922411
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.009150641025641004,
+    "ci95": [
+     -0.033397836538461574,
+     0.05205208333333333
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.022283953370905163,
+    "ci95": [
+     -0.07231956475737052,
+     0.11470251640208999
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.0180769230769231,
+    "ci95": [
+     -0.10006931089743591,
+     0.14234415064102565
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.026778729814947,
+    "ci95": [
+     -0.21762919112806478,
+     0.26434247393079546
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.0451762820512821,
+    "ci95": [
+     -0.12666746794871797,
+     0.03671714743589739
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.10077102603164101,
+    "ci95": [
+     -0.27375813667319676,
+     0.07628726873729472
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.038525641025641044,
+    "ci95": [
+     -0.11608974358974355,
+     0.04328966346153837
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.08817655609812758,
+    "ci95": [
+     -0.2551393661907364,
+     0.08477317750589942
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.0632532051282052,
+    "ci95": [
+     -0.11546474358974357,
+     -0.015784855769230773
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.127549755846588,
+    "ci95": [
+     -0.21651617435022336,
+     -0.034372880833720525
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.056602564102564146,
+    "ci95": [
+     -0.11636298076923081,
+     0.00019551282051268658
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.11495528591307458,
+    "ci95": [
+     -0.24118974453817132,
+     0.010828928414117485
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.0066506410256410575,
+    "ci95": [
+     -0.029183092948717966,
+     0.03519270833333338
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.01259446993351343,
+    "ci95": [
+     -0.07472292896127232,
+     0.08031695330405669
+    ],
+    "excludes_zero": false
+   }
+  ],
+  "episodes_detected": {
+   "LogisticRegression": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "kNN": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "DecisionTree": {
+    "detected_of_17": 14,
+    "exact_ci95": [
+     0.5656821271557161,
+     0.962014931929374
+    ]
+   },
+   "SVM": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "MLP": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "RandomForest": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "XGBoost": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   }
+  }
+ },
+ "nested_balanced_exhaustive": {
+  "per_model": {
+   "LogisticRegression": {
+    "accuracy": 0.8743910256410257,
+    "accuracy_ci95": [
+     0.7881558493589743,
+     0.9467175480769231
+    ],
+    "mcc": 0.7127600208255848,
+    "mcc_ci95": [
+     0.519967693693248,
+     0.8802845817252247
+    ]
+   },
+   "kNN": {
+    "accuracy": 0.815224358974359,
+    "accuracy_ci95": [
+     0.7275460737179487,
+     0.897245592948718
+    ],
+    "mcc": 0.580962598966858,
+    "mcc_ci95": [
+     0.37584052351933445,
+     0.7691000515272283
+    ]
+   },
+   "DecisionTree": {
+    "accuracy": 0.8710897435897436,
+    "accuracy_ci95": [
+     0.8044847756410257,
+     0.9309298878205129
+    ],
+    "mcc": 0.7000492057885507,
+    "mcc_ci95": [
+     0.5359145729300416,
+     0.8421059398168657
+    ]
+   },
+   "SVM": {
+    "accuracy": 0.8339903846153847,
+    "accuracy_ci95": [
+     0.7508161057692307,
+     0.9113794070512821
+    ],
+    "mcc": 0.6204887758000086,
+    "mcc_ci95": [
+     0.42496107356207613,
+     0.8013691992129585
+    ]
+   },
+   "MLP": {
+    "accuracy": 0.819551282051282,
+    "accuracy_ci95": [
+     0.7135729166666667,
+     0.9125504807692307
+    ],
+    "mcc": 0.5877614940178657,
+    "mcc_ci95": [
+     0.3575392128602617,
+     0.8028038058181193
+    ]
+   },
+   "RandomForest": {
+    "accuracy": 0.883349358974359,
+    "accuracy_ci95": [
+     0.8078044871794872,
+     0.948494391025641
+    ],
+    "mcc": 0.7292937382975415,
+    "mcc_ci95": [
+     0.5438433434696893,
+     0.8834308588192533
+    ]
+   },
+   "XGBoost": {
+    "accuracy": 0.8675480769230769,
+    "accuracy_ci95": [
+     0.7858918269230769,
+     0.9398257211538462
+    ],
+    "mcc": 0.6920381831400906,
+    "mcc_ci95": [
+     0.4960950763784659,
+     0.8630195750687556
+    ]
+   }
+  },
+  "pairwise": [
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "accuracy",
+    "diff": 0.0591666666666667,
+    "ci95": [
+     -0.02016105769230771,
+     0.13729206730769222
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "mcc",
+    "diff": 0.13179742185872678,
+    "ci95": [
+     -0.028458183777851913,
+     0.2927594648491399
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": 0.003301282051282106,
+    "ci95": [
+     -0.06490424679487179,
+     0.05452003205128209
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": 0.012710815037034084,
+    "ci95": [
+     -0.12060580433968932,
+     0.13108504861104053
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.040400641025641004,
+    "ci95": [
+     -0.0010576923076922595,
+     0.09286899038461544
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.09227124502557615,
+    "ci95": [
+     -0.0014495422140171049,
+     0.2214088840996414
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.05483974358974364,
+    "ci95": [
+     -0.056523637820512805,
+     0.15766546474358964
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.12499852680771906,
+    "ci95": [
+     -0.10352440039554586,
+     0.32799103316450595
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.00895833333333329,
+    "ci95": [
+     -0.07952323717948726,
+     0.04330208333333341
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.016533717471956755,
+    "ci95": [
+     -0.15349448093141277,
+     0.10400547405769771
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.006842948717948771,
+    "ci95": [
+     -0.06407331730769228,
+     0.07315785256410257
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.020721837685494182,
+    "ci95": [
+     -0.12349085566538479,
+     0.16935957384470499
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.055865384615384595,
+    "ci95": [
+     -0.10767868589743594,
+     -0.006345352564102511
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.1190866068216927,
+    "ci95": [
+     -0.2251284120274355,
+     -0.013314857703703224
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.018766025641025696,
+    "ci95": [
+     -0.07365424679487181,
+     0.036875400641025735
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": -0.03952617683315063,
+    "ci95": [
+     -0.14918699243737218,
+     0.07308368357326121
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": -0.0043269230769230616,
+    "ci95": [
+     -0.052131410256410216,
+     0.04182732371794878
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": -0.006798895051007725,
+    "ci95": [
+     -0.11291974982521151,
+     0.08420265855831154
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.06812499999999999,
+    "ci95": [
+     -0.11294871794871786,
+     -0.0262820512820513
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.14833113933068354,
+    "ci95": [
+     -0.23116215277610386,
+     -0.06448331861269309
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.05232371794871793,
+    "ci95": [
+     -0.09298076923076926,
+     -0.019855368589743516
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.1110755841732326,
+    "ci95": [
+     -0.19706581404458534,
+     -0.044181951563905114
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.0370993589743589,
+    "ci95": [
+     -0.01709975961538463,
+     0.09761258012820512
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.07956042998854207,
+    "ci95": [
+     -0.044470778041918985,
+     0.2105280095674939
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.05153846153846153,
+    "ci95": [
+     -0.008206330128205121,
+     0.1167948717948718
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.11228771177068497,
+    "ci95": [
+     -0.01902129132317986,
+     0.22838556838991078
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.012259615384615397,
+    "ci95": [
+     -0.03857371794871789,
+     0.01107532051282057
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.02924453250899084,
+    "ci95": [
+     -0.09207288430560241,
+     0.02685087205896145
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.003541666666666665,
+    "ci95": [
+     -0.02796674679487186,
+     0.03613902243589746
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.008011022648460098,
+    "ci95": [
+     -0.06546950502267859,
+     0.07902863033825376
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.014439102564102635,
+    "ci95": [
+     -0.07548237179487174,
+     0.10376682692307693
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.0327272817821429,
+    "ci95": [
+     -0.15622297286879452,
+     0.20155133873676323
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.049358974358974295,
+    "ci95": [
+     -0.11080248397435896,
+     0.0040552884615384695
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.10880496249753291,
+    "ci95": [
+     -0.24019594062641014,
+     0.0116576201923569
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.03355769230769223,
+    "ci95": [
+     -0.090576923076923,
+     0.02057772435897443
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.07154940734008197,
+    "ci95": [
+     -0.19023491714071003,
+     0.045843141525798964
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.06379807692307693,
+    "ci95": [
+     -0.1236546474358975,
+     -0.010078525641025616
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.1415322442796758,
+    "ci95": [
+     -0.24492519394661527,
+     -0.026191851430922005
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.04799679487179487,
+    "ci95": [
+     -0.09243629807692316,
+     -0.004165865384615381
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.10427668912222487,
+    "ci95": [
+     -0.18126672532685426,
+     -0.009439221662058213
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.015801282051282062,
+    "ci95": [
+     -0.009968349358974346,
+     0.04311017628205122
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.03725555515745094,
+    "ci95": [
+     -0.02229864518741477,
+     0.09615062397747612
+    ],
+    "excludes_zero": false
+   }
+  ],
+  "episodes_detected": {
+   "LogisticRegression": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "kNN": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "DecisionTree": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "SVM": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "MLP": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "RandomForest": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "XGBoost": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   }
+  }
+ },
+ "modal_main": {
+  "per_model": {
+   "LogisticRegression": {
+    "accuracy": 0.8420192307692308,
+    "accuracy_ci95": [
+     0.7553201121794871,
+     0.9175160256410256
+    ],
+    "mcc": 0.6463013661232854,
+    "mcc_ci95": [
+     0.4482414432635286,
+     0.8195217972857368
+    ]
+   },
+   "kNN": {
+    "accuracy": 0.789775641025641,
+    "accuracy_ci95": [
+     0.7054166666666667,
+     0.8682852564102564
+    ],
+    "mcc": 0.5234430099038332,
+    "mcc_ci95": [
+     0.3131281925941667,
+     0.7119244608587465
+    ]
+   },
+   "DecisionTree": {
+    "accuracy": 0.890048076923077,
+    "accuracy_ci95": [
+     0.8208970352564102,
+     0.9479166666666666
+    ],
+    "mcc": 0.7470322509708993,
+    "mcc_ci95": [
+     0.5799865967470893,
+     0.884555728561721
+    ]
+   },
+   "SVM": {
+    "accuracy": 0.8466666666666667,
+    "accuracy_ci95": [
+     0.7730765224358974,
+     0.9142984775641025
+    ],
+    "mcc": 0.6441778071595157,
+    "mcc_ci95": [
+     0.45705826698687696,
+     0.8074949789549914
+    ]
+   },
+   "MLP": {
+    "accuracy": 0.8059455128205129,
+    "accuracy_ci95": [
+     0.708859375,
+     0.895770032051282
+    ],
+    "mcc": 0.5601285562417558,
+    "mcc_ci95": [
+     0.33963531491929333,
+     0.7652741401466275
+    ]
+   },
+   "RandomForest": {
+    "accuracy": 0.875849358974359,
+    "accuracy_ci95": [
+     0.7964547275641026,
+     0.9452732371794872
+    ],
+    "mcc": 0.7121570457145122,
+    "mcc_ci95": [
+     0.5192091694656877,
+     0.8771878658727955
+    ]
+   },
+   "XGBoost": {
+    "accuracy": 0.8809935897435898,
+    "accuracy_ci95": [
+     0.8086370192307692,
+     0.9430785256410256
+    ],
+    "mcc": 0.7249466709272796,
+    "mcc_ci95": [
+     0.5482502018692832,
+     0.8727665514462553
+    ]
+   },
+   "VaStump": {
+    "accuracy": 0.9104647435897436,
+    "accuracy_ci95": [
+     0.8461991185897436,
+     0.9641209935897436
+    ],
+    "mcc": 0.7934492354955184,
+    "mcc_ci95": [
+     0.6412299504859195,
+     0.9204443241400316
+    ]
+   }
+  },
+  "pairwise": [
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "accuracy",
+    "diff": 0.05224358974358978,
+    "ci95": [
+     -0.010563701923076872,
+     0.12487219551282053
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "mcc",
+    "diff": 0.12285835621945218,
+    "ci95": [
+     -0.007791541702534734,
+     0.28546879597300934
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.04802884615384617,
+    "ci95": [
+     -0.12554567307692302,
+     0.023271233974359
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.10073088484761394,
+    "ci95": [
+     -0.25704758207052075,
+     0.05077978093910134
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.004647435897435881,
+    "ci95": [
+     -0.05152243589743588,
+     0.03887980769230771
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.0021235589637697005,
+    "ci95": [
+     -0.08634645175961533,
+     0.10013175236922839
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.03607371794871794,
+    "ci95": [
+     -0.07080568910256416,
+     0.14086658653846157
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.08617280988152953,
+    "ci95": [
+     -0.12344117204352217,
+     0.2905092071744774
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.03383012820512821,
+    "ci95": [
+     -0.11110616987179485,
+     0.039333333333333255
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.06585567959122685,
+    "ci95": [
+     -0.21427150089757377,
+     0.0893890790632334
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.03897435897435897,
+    "ci95": [
+     -0.12040304487179491,
+     0.03982692307692305
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.07864530480399423,
+    "ci95": [
+     -0.24642073904659695,
+     0.0948599346780242
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.06844551282051281,
+    "ci95": [
+     -0.13511498397435895,
+     -0.014567307692307737
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.147147869372233,
+    "ci95": [
+     -0.2754339973666816,
+     -0.03188915358162833
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.10027243589743595,
+    "ci95": [
+     -0.17073798076923077,
+     -0.0343413461538462
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.22358924106706612,
+    "ci95": [
+     -0.3951070833783024,
+     -0.0716673597095921
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.05689102564102566,
+    "ci95": [
+     -0.09787379807692313,
+     -0.021105769230769234
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": -0.12073479725568248,
+    "ci95": [
+     -0.20135945973823732,
+     -0.046486361411684246
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": -0.016169871794871837,
+    "ci95": [
+     -0.0842479967948718,
+     0.05112219551282044
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": -0.03668554633792265,
+    "ci95": [
+     -0.18313657351955107,
+     0.0971527608171021
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.08607371794871799,
+    "ci95": [
+     -0.13979447115384613,
+     -0.04144190705128198
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.18871403581067903,
+    "ci95": [
+     -0.32036154413216594,
+     -0.08821596264847162
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.09121794871794875,
+    "ci95": [
+     -0.16732491987179485,
+     -0.015494791666666612
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.2015036610234464,
+    "ci95": [
+     -0.3852617518109167,
+     -0.024899896203406113
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.12068910256410259,
+    "ci95": [
+     -0.19819270833333325,
+     -0.05083173076923086
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.2700062255916852,
+    "ci95": [
+     -0.4486563794027671,
+     -0.11343274534966077
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.04338141025641029,
+    "ci95": [
+     -0.015064903846153901,
+     0.10695793269230765
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.10285444381138364,
+    "ci95": [
+     -0.032012328591192164,
+     0.2598265187805616
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.08410256410256411,
+    "ci95": [
+     0.028315304487179466,
+     0.14732652243589736
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.18690369472914348,
+    "ci95": [
+     0.062194124098175395,
+     0.33152507696286626
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": 0.014198717948717965,
+    "ci95": [
+     -0.03027283653846153,
+     0.06729206730769227
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": 0.0348752052563871,
+    "ci95": [
+     -0.06838065952547837,
+     0.16242633199518777
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": 0.009054487179487203,
+    "ci95": [
+     -0.002003205128205068,
+     0.029503205128205146
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": 0.022085580043619712,
+    "ci95": [
+     -0.004638498842928168,
+     0.07275234433614745
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.02041666666666664,
+    "ci95": [
+     -0.056363782051282035,
+     0.011538862179487132
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.046416984524619065,
+    "ci95": [
+     -0.126472191014165,
+     0.02723640858468208
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.040721153846153824,
+    "ci95": [
+     -0.03524118589743587,
+     0.12060937499999996
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.08404925091775983,
+    "ci95": [
+     -0.07923036941099723,
+     0.23871967744612543
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.029182692307692326,
+    "ci95": [
+     -0.07910296474358976,
+     0.02219791666666661
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.06797923855499655,
+    "ci95": [
+     -0.18571945971184697,
+     0.04616124843108567
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.03432692307692309,
+    "ci95": [
+     -0.10365705128205133,
+     0.034424278846153795
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.08076886376776393,
+    "ci95": [
+     -0.25069926109873464,
+     0.08187133609106075
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.06379807692307693,
+    "ci95": [
+     -0.11931169871794868,
+     -0.015784855769230773
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "SVM",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.1492714283360027,
+    "ci95": [
+     -0.2860256131320905,
+     -0.03605312345573968
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.06990384615384615,
+    "ci95": [
+     -0.12243709935897437,
+     -0.024870993589743647
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.15202848947275638,
+    "ci95": [
+     -0.25460066973572204,
+     -0.05787938856584842
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.07504807692307691,
+    "ci95": [
+     -0.14317788461538458,
+     -0.009598557692307767
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.16481811468552376,
+    "ci95": [
+     -0.32352678311655275,
+     -0.012748108830557839
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.10451923076923075,
+    "ci95": [
+     -0.18906129807692315,
+     -0.029823717948717965
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.23332067925376254,
+    "ci95": [
+     -0.40861999352144235,
+     -0.06894034895026369
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.005144230769230762,
+    "ci95": [
+     -0.06290104166666673,
+     0.051218749999999987
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.012789625212767386,
+    "ci95": [
+     -0.15138809539271386,
+     0.12046883889032946
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.0346153846153846,
+    "ci95": [
+     -0.10133253205128205,
+     0.014743589743589695
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.08129218978100616,
+    "ci95": [
+     -0.2344862548917463,
+     0.03401567319945817
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "XGBoost",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.02947115384615384,
+    "ci95": [
+     -0.07886378205128211,
+     0.010465945512820492
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "XGBoost",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.06850256456823878,
+    "ci95": [
+     -0.18504578792178533,
+     0.02452413167335438
+    ],
+    "excludes_zero": false
+   }
+  ],
+  "episodes_detected": {
+   "LogisticRegression": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "kNN": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "DecisionTree": {
+    "detected_of_17": 14,
+    "exact_ci95": [
+     0.5656821271557161,
+     0.962014931929374
+    ]
+   },
+   "SVM": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "MLP": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "RandomForest": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "XGBoost": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "VaStump": {
+    "detected_of_17": 14,
+    "exact_ci95": [
+     0.5656821271557161,
+     0.962014931929374
+    ]
+   }
+  }
+ },
+ "modal_balanced": {
+  "per_model": {
+   "LogisticRegression": {
+    "accuracy": 0.8525480769230769,
+    "accuracy_ci95": [
+     0.7592451923076924,
+     0.9313814102564102
+    ],
+    "mcc": 0.668751838879886,
+    "mcc_ci95": [
+     0.4710425630864238,
+     0.8469814578313879
+    ]
+   },
+   "kNN": {
+    "accuracy": 0.8130929487179487,
+    "accuracy_ci95": [
+     0.7240865384615385,
+     0.8959142628205128
+    ],
+    "mcc": 0.5732010356864289,
+    "mcc_ci95": [
+     0.36289886016357603,
+     0.7677449486799317
+    ]
+   },
+   "DecisionTree": {
+    "accuracy": 0.8819230769230769,
+    "accuracy_ci95": [
+     0.8148549679487179,
+     0.9413321314102564
+    ],
+    "mcc": 0.725802998471472,
+    "mcc_ci95": [
+     0.5640643599460001,
+     0.8665939822028192
+    ]
+   },
+   "SVM": {
+    "accuracy": 0.8555608974358975,
+    "accuracy_ci95": [
+     0.772943108974359,
+     0.9294567307692307
+    ],
+    "mcc": 0.6638572167250156,
+    "mcc_ci95": [
+     0.4616008296130003,
+     0.8412314758827875
+    ]
+   },
+   "MLP": {
+    "accuracy": 0.8049198717948718,
+    "accuracy_ci95": [
+     0.684995592948718,
+     0.9085464743589743
+    ],
+    "mcc": 0.5585265939847098,
+    "mcc_ci95": [
+     0.3108661245565253,
+     0.7913699169070098
+    ]
+   },
+   "RandomForest": {
+    "accuracy": 0.8871955128205128,
+    "accuracy_ci95": [
+     0.8125476762820513,
+     0.9515544871794872
+    ],
+    "mcc": 0.7387355036927732,
+    "mcc_ci95": [
+     0.5570196087560292,
+     0.889934693537626
+    ]
+   },
+   "XGBoost": {
+    "accuracy": 0.8930769230769231,
+    "accuracy_ci95": [
+     0.8299354967948718,
+     0.948701923076923
+    ],
+    "mcc": 0.7524576264630515,
+    "mcc_ci95": [
+     0.6000102978325115,
+     0.882880232287595
+    ]
+   },
+   "VaStump": {
+    "accuracy": 0.9169070512820513,
+    "accuracy_ci95": [
+     0.8535572916666666,
+     0.9694395032051283
+    ],
+    "mcc": 0.8086737280293372,
+    "mcc_ci95": [
+     0.6589942480401915,
+     0.931174405118483
+    ]
+   }
+  },
+  "pairwise": [
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "accuracy",
+    "diff": 0.0394551282051282,
+    "ci95": [
+     -0.0439174679487179,
+     0.1285264423076924
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "kNN",
+    "metric": "mcc",
+    "diff": 0.0955508031934571,
+    "ci95": [
+     -0.07258606771937552,
+     0.28857210714639064
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.02937500000000004,
+    "ci95": [
+     -0.1086866987179488,
+     0.042407051282051154
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.05705115959158602,
+    "ci95": [
+     -0.20867611081463985,
+     0.10108789335700102
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.003012820512820591,
+    "ci95": [
+     -0.042692307692307696,
+     0.045705128205128176
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.004894622154870354,
+    "ci95": [
+     -0.07446107503463995,
+     0.11912800041415404
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.04762820512820509,
+    "ci95": [
+     -0.08045192307692302,
+     0.18199278846153835
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.11022524489517616,
+    "ci95": [
+     -0.1437579890422301,
+     0.36230977541866066
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.03464743589743591,
+    "ci95": [
+     -0.11396073717948711,
+     0.03503565705128194
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.0699836648128872,
+    "ci95": [
+     -0.21581142406905462,
+     0.0835352229550907
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.04052884615384622,
+    "ci95": [
+     -0.11375080128205119,
+     0.02335176282051278
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.08370578758316549,
+    "ci95": [
+     -0.2216957076627368,
+     0.05641972244306638
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.06435897435897442,
+    "ci95": [
+     -0.1457375801282051,
+     0.000593349358974429
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "LogisticRegression",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.13992188914945125,
+    "ci95": [
+     -0.29669205846033153,
+     0.0010617032681311098
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "accuracy",
+    "diff": -0.06883012820512824,
+    "ci95": [
+     -0.12671554487179484,
+     -0.01393830128205129
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "DecisionTree",
+    "metric": "mcc",
+    "diff": -0.15260196278504312,
+    "ci95": [
+     -0.2855505596664774,
+     -0.029299245202622056
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": -0.04246794871794879,
+    "ci95": [
+     -0.11706850961538459,
+     0.017852964743589828
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": -0.09065618103858675,
+    "ci95": [
+     -0.24241285660390108,
+     0.037705039641674674
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.008173076923076894,
+    "ci95": [
+     -0.0546646634615385,
+     0.07448758012820517
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.014674441701719054,
+    "ci95": [
+     -0.12422898824397696,
+     0.13698164273143532
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.0741025641025641,
+    "ci95": [
+     -0.12466426282051292,
+     -0.02712820512820522
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.1655344680063443,
+    "ci95": [
+     -0.2726812005745839,
+     -0.0673613676834526
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.07998397435897442,
+    "ci95": [
+     -0.14399118589743587,
+     -0.021009214743589688
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.1792565907766226,
+    "ci95": [
+     -0.3200123586188123,
+     -0.045726248126171994
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.10381410256410262,
+    "ci95": [
+     -0.18972836538461535,
+     -0.02647275641025647
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "kNN",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.23547269234290835,
+    "ci95": [
+     -0.427828331857391,
+     -0.06085799540394712
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "accuracy",
+    "diff": 0.02636217948717945,
+    "ci95": [
+     -0.040883814102564184,
+     0.09445552884615388
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "SVM",
+    "metric": "mcc",
+    "diff": 0.061945781746456374,
+    "ci95": [
+     -0.09581489149021985,
+     0.22076641449625958
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.07700320512820513,
+    "ci95": [
+     0.007018830128205084,
+     0.1565228365384615
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.16727640448676218,
+    "ci95": [
+     0.016222007276807015,
+     0.30666224025395555
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.005272435897435868,
+    "ci95": [
+     -0.0364751602564103,
+     0.03038501602564098
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.012932505221301183,
+    "ci95": [
+     -0.08699067977417338,
+     0.07216724171993513
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.01115384615384618,
+    "ci95": [
+     -0.028253205128205172,
+     0.0015224358974359475
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.02665462799157947,
+    "ci95": [
+     -0.06437974086444812,
+     0.0038428916266914316
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.03498397435897438,
+    "ci95": [
+     -0.08069110576923076,
+     0.0021005608974358817
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "DecisionTree",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.08287072955786523,
+    "ci95": [
+     -0.1897661205679292,
+     0.005982823329181689
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "accuracy",
+    "diff": 0.05064102564102568,
+    "ci95": [
+     -0.057917868589743536,
+     0.17751762820512818
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "MLP",
+    "metric": "mcc",
+    "diff": 0.1053306227403058,
+    "ci95": [
+     -0.12898943581356748,
+     0.3435422357615316
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.03163461538461532,
+    "ci95": [
+     -0.09256450320512817,
+     0.028239182692307695
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.07487828696775756,
+    "ci95": [
+     -0.21261201884296005,
+     0.06837556079692271
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.03751602564102563,
+    "ci95": [
+     -0.09878245192307696,
+     0.021315304487179502
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.08860040973803585,
+    "ci95": [
+     -0.23204560604987706,
+     0.05149195145251231
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.06134615384615383,
+    "ci95": [
+     -0.13674879807692306,
+     0.0015248397435897575
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "SVM",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.1448165113043216,
+    "ci95": [
+     -0.3232728706694523,
+     0.004033667995642127
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "accuracy",
+    "diff": -0.082275641025641,
+    "ci95": [
+     -0.16187700320512818,
+     -0.014166266025641134
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "RandomForest",
+    "metric": "mcc",
+    "diff": -0.18020890970806336,
+    "ci95": [
+     -0.30862072018404,
+     -0.03706232839476395
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.08815705128205131,
+    "ci95": [
+     -0.18056129807692306,
+     -0.010880608974358935
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.19393103247834165,
+    "ci95": [
+     -0.3534007640453932,
+     -0.02567631148265075
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.11198717948717951,
+    "ci95": [
+     -0.2233657852564102,
+     -0.024294471153846142
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "MLP",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.2501471340446274,
+    "ci95": [
+     -0.455625341053362,
+     -0.05619619337502118
+    ],
+    "excludes_zero": true
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "accuracy",
+    "diff": -0.005881410256410313,
+    "ci95": [
+     -0.042195913461538455,
+     0.026539663461538417
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "XGBoost",
+    "metric": "mcc",
+    "diff": -0.013722122770278289,
+    "ci95": [
+     -0.10053340484993978,
+     0.06308397431879635
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.02971153846153851,
+    "ci95": [
+     -0.08577083333333338,
+     0.013895432692307702
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "RandomForest",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.06993822433656405,
+    "ci95": [
+     -0.20400344939991993,
+     0.03428209071596391
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "XGBoost",
+    "b": "VaStump",
+    "metric": "accuracy",
+    "diff": -0.023830128205128198,
+    "ci95": [
+     -0.06048157051282056,
+     0.009007612179487152
+    ],
+    "excludes_zero": false
+   },
+   {
+    "a": "XGBoost",
+    "b": "VaStump",
+    "metric": "mcc",
+    "diff": -0.05621610156628576,
+    "ci95": [
+     -0.14377537321032902,
+     0.022223489345913377
+    ],
+    "excludes_zero": false
+   }
+  ],
+  "episodes_detected": {
+   "LogisticRegression": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "kNN": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "DecisionTree": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "SVM": {
+    "detected_of_17": 12,
+    "exact_ci95": [
+     0.4404172812456628,
+     0.89686448562968
+    ]
+   },
+   "MLP": {
+    "detected_of_17": 11,
+    "exact_ci95": [
+     0.3832836634434029,
+     0.857902516889779
+    ]
+   },
+   "RandomForest": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "XGBoost": {
+    "detected_of_17": 13,
+    "exact_ci95": [
+     0.5010067267954198,
+     0.9318922595626433
+    ]
+   },
+   "VaStump": {
+    "detected_of_17": 14,
+    "exact_ci95": [
+     0.5656821271557161,
+     0.962014931929374
+    ]
+   }
+  }
+ }
+}

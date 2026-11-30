@@ -1,0 +1,290 @@
+{
+ "main/a_all_29_features": {
+  "LogisticRegression": {
+   "accuracy_mean": 0.817680054585937,
+   "mcc_fold_mean": 0.4808593121946182,
+   "pooled": {
+    "accuracy": 0.8420192307692308,
+    "recall": 0.7847058823529411,
+    "specificity": 0.8698571428571429,
+    "mcc": 0.6463013661232854
+   }
+  },
+  "kNN": {
+   "accuracy_mean": 0.768228024072877,
+   "mcc_fold_mean": 0.3716797461503342,
+   "pooled": {
+    "accuracy": 0.789775641025641,
+    "recall": 0.6830392156862745,
+    "specificity": 0.8416190476190476,
+    "mcc": 0.5234430099038332
+   }
+  },
+  "DecisionTree": {
+   "accuracy_mean": 0.8560343783667312,
+   "mcc_fold_mean": 0.5266565387032774,
+   "pooled": {
+    "accuracy": 0.890048076923077,
+    "recall": 0.8021078431372549,
+    "specificity": 0.9327619047619048,
+    "mcc": 0.7470322509708993
+   }
+  },
+  "SVM": {
+   "accuracy_mean": 0.8150630060571237,
+   "mcc_fold_mean": 0.4488014182904653,
+   "pooled": {
+    "accuracy": 0.8466666666666667,
+    "recall": 0.7147058823529412,
+    "specificity": 0.9107619047619048,
+    "mcc": 0.6441778071595157
+   }
+  },
+  "MLP": {
+   "accuracy_mean": 0.7662344944815533,
+   "mcc_fold_mean": 0.40514905410892865,
+   "pooled": {
+    "accuracy": 0.8059455128205129,
+    "recall": 0.7078921568627451,
+    "specificity": 0.8535714285714285,
+    "mcc": 0.5601285562417558
+   }
+  },
+  "RandomForest": {
+   "accuracy_mean": 0.8390803050707463,
+   "mcc_fold_mean": 0.5278311292161841,
+   "pooled": {
+    "accuracy": 0.875849358974359,
+    "recall": 0.754264705882353,
+    "specificity": 0.9349047619047619,
+    "mcc": 0.7121570457145122
+   }
+  },
+  "XGBoost": {
+   "accuracy_mean": 0.8370391923436041,
+   "mcc_fold_mean": 0.526863810552803,
+   "pooled": {
+    "accuracy": 0.8809935897435898,
+    "recall": 0.7739705882352941,
+    "specificity": 0.9329761904761905,
+    "mcc": 0.7249466709272796
+   }
+  }
+ },
+ "main/c_instantaneous_11": {
+  "LogisticRegression": {
+   "accuracy_mean": 0.8182127106825636,
+   "mcc_fold_mean": 0.48067819111131954,
+   "pooled": {
+    "accuracy": 0.8401282051282051,
+    "recall": 0.8025,
+    "specificity": 0.8584047619047619,
+    "mcc": 0.6468093384033762
+   }
+  },
+  "kNN": {
+   "accuracy_mean": 0.7631739450908568,
+   "mcc_fold_mean": 0.36216028476212725,
+   "pooled": {
+    "accuracy": 0.787772435897436,
+    "recall": 0.6860294117647059,
+    "specificity": 0.8371904761904762,
+    "mcc": 0.5204436628226206
+   }
+  },
+  "DecisionTree": {
+   "accuracy_mean": 0.8524118458066988,
+   "mcc_fold_mean": 0.5234689202759198,
+   "pooled": {
+    "accuracy": 0.88625,
+    "recall": 0.7990686274509804,
+    "specificity": 0.9285952380952381,
+    "mcc": 0.7385046743534931
+   }
+  },
+  "SVM": {
+   "accuracy_mean": 0.823613550120903,
+   "mcc_fold_mean": 0.4546185784922811,
+   "pooled": {
+    "accuracy": 0.8538942307692308,
+    "recall": 0.7073529411764706,
+    "specificity": 0.9250714285714285,
+    "mcc": 0.6595162321148663
+   }
+  },
+  "MLP": {
+   "accuracy_mean": 0.7221489064856711,
+   "mcc_fold_mean": 0.3140814721343421,
+   "pooled": {
+    "accuracy": 0.749375,
+    "recall": 0.673186274509804,
+    "specificity": 0.7863809523809524,
+    "mcc": 0.4480847081524064
+   }
+  },
+  "RandomForest": {
+   "accuracy_mean": 0.8133885977040388,
+   "mcc_fold_mean": 0.46434778287959505,
+   "pooled": {
+    "accuracy": 0.8458173076923077,
+    "recall": 0.6907843137254902,
+    "specificity": 0.9211190476190476,
+    "mcc": 0.6400345609858973
+   }
+  },
+  "XGBoost": {
+   "accuracy_mean": 0.8305056420431421,
+   "mcc_fold_mean": 0.5408018494636508,
+   "pooled": {
+    "accuracy": 0.8799358974358974,
+    "recall": 0.7537254901960785,
+    "specificity": 0.9412380952380952,
+    "mcc": 0.7214439123096724
+   }
+  }
+ },
+ "balanced/a_all_29_features": {
+  "LogisticRegression": {
+   "accuracy_mean": 0.8475366809116809,
+   "mcc_fold_mean": 0.6740017781270061,
+   "pooled": {
+    "accuracy": 0.8525480769230769,
+    "recall": 0.795,
+    "specificity": 0.8805,
+    "mcc": 0.668751838879886
+   }
+  },
+  "kNN": {
+   "accuracy_mean": 0.8057574786324788,
+   "mcc_fold_mean": 0.556404852400838,
+   "pooled": {
+    "accuracy": 0.8130929487179487,
+    "recall": 0.7043137254901961,
+    "specificity": 0.8659285714285714,
+    "mcc": 0.5732010356864289
+   }
+  },
+  "DecisionTree": {
+   "accuracy_mean": 0.8739079415954417,
+   "mcc_fold_mean": 0.7104374486414327,
+   "pooled": {
+    "accuracy": 0.8819230769230769,
+    "recall": 0.7425,
+    "specificity": 0.9496428571428571,
+    "mcc": 0.725802998471472
+   }
+  },
+  "SVM": {
+   "accuracy_mean": 0.8535210113960114,
+   "mcc_fold_mean": 0.6602550591498152,
+   "pooled": {
+    "accuracy": 0.8555608974358975,
+    "recall": 0.7152941176470589,
+    "specificity": 0.9236904761904762,
+    "mcc": 0.6638572167250156
+   }
+  },
+  "MLP": {
+   "accuracy_mean": 0.790806267806268,
+   "mcc_fold_mean": 0.5477054293170768,
+   "pooled": {
+    "accuracy": 0.8049198717948718,
+    "recall": 0.7094117647058824,
+    "specificity": 0.8513095238095238,
+    "mcc": 0.5585265939847098
+   }
+  },
+  "RandomForest": {
+   "accuracy_mean": 0.8796575854700855,
+   "mcc_fold_mean": 0.7282113818055763,
+   "pooled": {
+    "accuracy": 0.8871955128205128,
+    "recall": 0.7312745098039216,
+    "specificity": 0.9629285714285715,
+    "mcc": 0.7387355036927732
+   }
+  },
+  "XGBoost": {
+   "accuracy_mean": 0.8876994301994302,
+   "mcc_fold_mean": 0.7397903331813847,
+   "pooled": {
+    "accuracy": 0.8930769230769231,
+    "recall": 0.7544117647058823,
+    "specificity": 0.9604285714285714,
+    "mcc": 0.7524576264630515
+   }
+  }
+ },
+ "balanced/c_instantaneous_11": {
+  "LogisticRegression": {
+   "accuracy_mean": 0.8467597934472936,
+   "mcc_fold_mean": 0.6697604664370185,
+   "pooled": {
+    "accuracy": 0.8518429487179487,
+    "recall": 0.803235294117647,
+    "specificity": 0.875452380952381,
+    "mcc": 0.669071291317428
+   }
+  },
+  "kNN": {
+   "accuracy_mean": 0.785985933048433,
+   "mcc_fold_mean": 0.5171071495388353,
+   "pooled": {
+    "accuracy": 0.7944230769230769,
+    "recall": 0.6997549019607843,
+    "specificity": 0.8404047619047619,
+    "mcc": 0.5363697869103036
+   }
+  },
+  "DecisionTree": {
+   "accuracy_mean": 0.8716189458689458,
+   "mcc_fold_mean": 0.7088791121561953,
+   "pooled": {
+    "accuracy": 0.8795993589743589,
+    "recall": 0.7275,
+    "specificity": 0.9534761904761905,
+    "mcc": 0.720236990387395
+   }
+  },
+  "SVM": {
+   "accuracy_mean": 0.8629285968660968,
+   "mcc_fold_mean": 0.6717642402900701,
+   "pooled": {
+    "accuracy": 0.8639903846153846,
+    "recall": 0.7155392156862745,
+    "specificity": 0.9360952380952381,
+    "mcc": 0.6830926299874325
+   }
+  },
+  "MLP": {
+   "accuracy_mean": 0.7766063034188034,
+   "mcc_fold_mean": 0.5261958507404771,
+   "pooled": {
+    "accuracy": 0.7884294871794871,
+    "recall": 0.7279411764705882,
+    "specificity": 0.8178095238095238,
+    "mcc": 0.5331481510102657
+   }
+  },
+  "RandomForest": {
+   "accuracy_mean": 0.8560158475783476,
+   "mcc_fold_mean": 0.6732467100863967,
+   "pooled": {
+    "accuracy": 0.8630448717948718,
+    "recall": 0.672156862745098,
+    "specificity": 0.9557619047619048,
+    "mcc": 0.6806703095960526
+   }
+  },
+  "XGBoost": {
+   "accuracy_mean": 0.8799846866096867,
+   "mcc_fold_mean": 0.7263602249518094,
+   "pooled": {
+    "accuracy": 0.886474358974359,
+    "recall": 0.7320098039215687,
+    "specificity": 0.9615,
+    "mcc": 0.7369256357667393
+   }
+  }
+ }
+}

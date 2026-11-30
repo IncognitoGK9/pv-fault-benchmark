@@ -1,0 +1,275 @@
+{
+ "submitted folds, nested 15-draw search": {
+  "accuracy": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "RandomForest",
+     0.008544921875
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.00128173828125
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 1.0,
+   "min_corrected_t_unadjusted": 0.07507721267159168,
+   "n_wilcoxon_unadjusted_lt_05": 4,
+   "n_corrected_t_unadjusted_lt_05": 0
+  },
+  "mcc": {
+   "wilcoxon_holm_significant": [],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.07025798043286853,
+   "min_corrected_t_holm": 1.0,
+   "min_corrected_t_unadjusted": 0.13295232261517984,
+   "n_wilcoxon_unadjusted_lt_05": 7,
+   "n_corrected_t_unadjusted_lt_05": 0
+  }
+ },
+ "submitted folds, fixed settings (Table 5)": {
+  "accuracy": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "RandomForest",
+     0.00640869140625
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.023193359375
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00640869140625,
+   "min_corrected_t_holm": 1.0,
+   "min_corrected_t_unadjusted": 0.06685123702427939,
+   "n_wilcoxon_unadjusted_lt_05": 6,
+   "n_corrected_t_unadjusted_lt_05": 0
+  },
+  "mcc": {
+   "wilcoxon_holm_significant": [],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.07025798043286853,
+   "min_corrected_t_holm": 1.0,
+   "min_corrected_t_unadjusted": 0.11728083179793958,
+   "n_wilcoxon_unadjusted_lt_05": 6,
+   "n_corrected_t_unadjusted_lt_05": 0
+  }
+ },
+ "two-class folds, nested exhaustive search": {
+  "accuracy": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.0054931640625
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.00244140625
+    ],
+    [
+     "DecisionTree",
+     "MLP",
+     0.0145263671875
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.00244140625
+    ],
+    [
+     "MLP",
+     "XGBoost",
+     0.0322265625
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.40356635294240395,
+   "min_corrected_t_unadjusted": 0.019217445378209713,
+   "n_wilcoxon_unadjusted_lt_05": 9,
+   "n_corrected_t_unadjusted_lt_05": 1
+  },
+  "mcc": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.0076904296875
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.00347900390625
+    ],
+    [
+     "DecisionTree",
+     "MLP",
+     0.01971435546875
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.00244140625
+    ],
+    [
+     "MLP",
+     "XGBoost",
+     0.0419921875
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.4184782163344275,
+   "min_corrected_t_unadjusted": 0.019927534111163214,
+   "n_wilcoxon_unadjusted_lt_05": 10,
+   "n_corrected_t_unadjusted_lt_05": 2
+  }
+ },
+ "two-class folds, nested 15-draw search": {
+  "accuracy": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.00579833984375
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.00244140625
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.00579833984375
+    ],
+    [
+     "MLP",
+     "XGBoost",
+     0.02593994140625
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.4827133899170079,
+   "min_corrected_t_unadjusted": 0.0229863519008099,
+   "n_wilcoxon_unadjusted_lt_05": 8,
+   "n_corrected_t_unadjusted_lt_05": 1
+  },
+  "mcc": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.0076904296875
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.00244140625
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.00579833984375
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.4415040664019206,
+   "min_corrected_t_unadjusted": 0.021024003161996218,
+   "n_wilcoxon_unadjusted_lt_05": 10,
+   "n_corrected_t_unadjusted_lt_05": 2
+  }
+ },
+ "two-class folds, fixed settings (Table 5)": {
+  "accuracy": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.00811767578125
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.006103515625
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.010986328125
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.1587654193890929,
+   "min_corrected_t_unadjusted": 0.00756025806614728,
+   "n_wilcoxon_unadjusted_lt_05": 7,
+   "n_corrected_t_unadjusted_lt_05": 1
+  },
+  "mcc": {
+   "wilcoxon_holm_significant": [
+    [
+     "kNN",
+     "DecisionTree",
+     0.0162353515625
+    ],
+    [
+     "kNN",
+     "RandomForest",
+     0.00128173828125
+    ],
+    [
+     "kNN",
+     "XGBoost",
+     0.003662109375
+    ],
+    [
+     "MLP",
+     "RandomForest",
+     0.0162353515625
+    ]
+   ],
+   "corrected_t_holm_significant": [],
+   "min_wilcoxon_holm": 0.00128173828125,
+   "min_corrected_t_holm": 0.24719741081960292,
+   "min_corrected_t_unadjusted": 0.011771305277123948,
+   "n_wilcoxon_unadjusted_lt_05": 7,
+   "n_corrected_t_unadjusted_lt_05": 2
+  }
+ }
+}

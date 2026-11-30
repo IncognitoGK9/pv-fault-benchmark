@@ -1,0 +1,90 @@
+C1 CLASSIFIERS WITHOUT WINDOWED FEATURES (modal settings, SMOTE, 15 folds)
+  Fold design: main. Mean accuracy / pooled MCC
+  Model                 (a) all 29 features   (c) 11 instantaneous
+  LogisticRegression      0.818 / 0.646         0.818 / 0.647   
+  kNN                     0.768 / 0.523         0.763 / 0.520   
+  DecisionTree            0.856 / 0.747         0.852 / 0.739   
+  SVM                     0.815 / 0.644         0.824 / 0.660   
+  MLP                     0.766 / 0.560         0.722 / 0.448   
+  RandomForest            0.839 / 0.712         0.813 / 0.640   
+  XGBoost                 0.837 / 0.725         0.831 / 0.721   
+  Fold design: balanced. Mean accuracy / pooled MCC
+  Model                 (a) all 29 features   (c) 11 instantaneous
+  LogisticRegression      0.848 / 0.669         0.847 / 0.669   
+  kNN                     0.806 / 0.573         0.786 / 0.536   
+  DecisionTree            0.874 / 0.726         0.872 / 0.720   
+  SVM                     0.854 / 0.664         0.863 / 0.683   
+  MLP                     0.791 / 0.559         0.777 / 0.533   
+  RandomForest            0.880 / 0.739         0.856 / 0.681   
+  XGBoost                 0.888 / 0.752         0.880 / 0.737   
+
+C2 METRICS RE-WEIGHTED TO FIELD PREVALENCE (2.83%), pooled out-of-fold counts
+  Model               Recall    Spec  BalAcc | Prec32.7  MCC32.7 | Prec2.83  MCC2.83  Acc2.83  FA/1000
+  LogisticRegression   0.781   0.876   0.828 |    0.753    0.651 |    0.155    0.311    0.873    120.8
+  kNN                  0.705   0.837   0.771 |    0.677    0.536 |    0.112    0.234    0.833    158.8
+  DecisionTree         0.782   0.891   0.836 |    0.777    0.671 |    0.172    0.333    0.888    106.1
+  SVM                  0.685   0.894   0.790 |    0.758    0.596 |    0.158    0.293    0.888    103.0
+  MLP                  0.710   0.830   0.770 |    0.670    0.533 |    0.109    0.231    0.827    164.9
+  RandomForest         0.754   0.933   0.843 |    0.846    0.709 |    0.247    0.406    0.928     64.8
+  XGBoost              0.761   0.928   0.844 |    0.837    0.707 |    0.235    0.396    0.923     69.9
+  VaThreshold          0.809   0.960   0.884 |    0.907    0.793 |    0.368    0.528    0.955     39.3
+  Always predicting no fault at field prevalence: accuracy 0.972, MCC 0.
+
+C3 EPISODE-LEVEL CLUSTER BOOTSTRAP (10000 resamples of the 17 fault and 7 no-fault episodes), source: nested_main_draw15
+  Model                     pooled acc [95% CI]        pooled MCC [95% CI]  episodes detected (recall >= 0.5) [exact 95% CI]
+  LogisticRegression 0.845 [0.758, 0.920]      0.651 [0.452, 0.823]      13/17 [0.50, 0.93]
+  kNN                0.794 [0.712, 0.870]      0.536 [0.336, 0.717]      12/17 [0.44, 0.90]
+  DecisionTree       0.855 [0.772, 0.929]      0.671 [0.478, 0.841]      13/17 [0.50, 0.93]
+  SVM                0.826 [0.739, 0.906]      0.596 [0.380, 0.788]      12/17 [0.44, 0.90]
+  MLP                0.791 [0.683, 0.889]      0.533 [0.301, 0.753]      12/17 [0.44, 0.90]
+  RandomForest       0.875 [0.793, 0.945]      0.709 [0.513, 0.877]      13/17 [0.50, 0.93]
+  XGBoost            0.873 [0.805, 0.933]      0.707 [0.540, 0.850]      13/17 [0.50, 0.93]
+  Pairwise differences whose 95% interval excludes zero: LogisticRegression vs kNN (mcc, +0.114 [+0.003, +0.245]); kNN vs RandomForest (accuracy, -0.081 [-0.127, -0.041]); kNN vs RandomForest (mcc, -0.173 [-0.276, -0.086]); kNN vs XGBoost (accuracy, -0.080 [-0.136, -0.024]); kNN vs XGBoost (mcc, -0.171 [-0.303, -0.044]); DecisionTree vs MLP (accuracy, +0.064 [+0.008, +0.126]); DecisionTree vs MLP (mcc, +0.139 [+0.008, +0.283]); MLP vs RandomForest (accuracy, -0.084 [-0.138, -0.034]); MLP vs RandomForest (mcc, -0.176 [-0.271, -0.079]); MLP vs XGBoost (accuracy, -0.082 [-0.157, -0.016]); MLP vs XGBoost (mcc, -0.174 [-0.319, -0.032])
+
+C3 EPISODE-LEVEL CLUSTER BOOTSTRAP (10000 resamples of the 17 fault and 7 no-fault episodes), source: nested_balanced_exhaustive
+  Model                     pooled acc [95% CI]        pooled MCC [95% CI]  episodes detected (recall >= 0.5) [exact 95% CI]
+  LogisticRegression 0.862 [0.783, 0.932]      0.686 [0.505, 0.849]      13/17 [0.50, 0.93]
+  kNN                0.813 [0.724, 0.896]      0.575 [0.366, 0.768]      12/17 [0.44, 0.90]
+  DecisionTree       0.866 [0.791, 0.934]      0.689 [0.506, 0.849]      12/17 [0.44, 0.90]
+  SVM                0.858 [0.782, 0.929]      0.671 [0.487, 0.838]      12/17 [0.44, 0.90]
+  MLP                0.780 [0.647, 0.896]      0.512 [0.251, 0.765]      11/17 [0.38, 0.86]
+  RandomForest       0.885 [0.809, 0.950]      0.733 [0.547, 0.887]      13/17 [0.50, 0.93]
+  XGBoost            0.887 [0.820, 0.946]      0.737 [0.577, 0.876]      12/17 [0.44, 0.90]
+  Pairwise differences whose 95% interval excludes zero: kNN vs DecisionTree (accuracy, -0.053 [-0.101, -0.009]); kNN vs DecisionTree (mcc, -0.114 [-0.216, -0.014]); kNN vs RandomForest (accuracy, -0.072 [-0.118, -0.030]); kNN vs RandomForest (mcc, -0.157 [-0.242, -0.074]); kNN vs XGBoost (accuracy, -0.074 [-0.129, -0.025]); kNN vs XGBoost (mcc, -0.162 [-0.266, -0.059]); DecisionTree vs MLP (accuracy, +0.086 [+0.016, +0.167]); DecisionTree vs MLP (mcc, +0.176 [+0.036, +0.299]); MLP vs RandomForest (accuracy, -0.105 [-0.197, -0.025]); MLP vs RandomForest (mcc, -0.220 [-0.356, -0.064]); MLP vs XGBoost (accuracy, -0.107 [-0.209, -0.021]); MLP vs XGBoost (mcc, -0.224 [-0.378, -0.052])
+
+C3 EPISODE-LEVEL CLUSTER BOOTSTRAP (10000 resamples of the 17 fault and 7 no-fault episodes), source: modal_main
+  Model                     pooled acc [95% CI]        pooled MCC [95% CI]  episodes detected (recall >= 0.5) [exact 95% CI]
+  LogisticRegression 0.842 [0.755, 0.918]      0.646 [0.448, 0.820]      13/17 [0.50, 0.93]
+  kNN                0.790 [0.705, 0.868]      0.523 [0.313, 0.712]      12/17 [0.44, 0.90]
+  DecisionTree       0.890 [0.821, 0.948]      0.747 [0.580, 0.885]      14/17 [0.57, 0.96]
+  SVM                0.847 [0.773, 0.914]      0.644 [0.457, 0.807]      12/17 [0.44, 0.90]
+  MLP                0.806 [0.709, 0.896]      0.560 [0.340, 0.765]      12/17 [0.44, 0.90]
+  RandomForest       0.876 [0.796, 0.945]      0.712 [0.519, 0.877]      13/17 [0.50, 0.93]
+  XGBoost            0.881 [0.809, 0.943]      0.725 [0.548, 0.873]      13/17 [0.50, 0.93]
+  VaStump            0.910 [0.846, 0.964]      0.793 [0.641, 0.920]      14/17 [0.57, 0.96]
+  Pairwise differences whose 95% interval excludes zero: LogisticRegression vs VaStump (accuracy, -0.068 [-0.135, -0.015]); LogisticRegression vs VaStump (mcc, -0.147 [-0.275, -0.032]); kNN vs DecisionTree (accuracy, -0.100 [-0.171, -0.034]); kNN vs DecisionTree (mcc, -0.224 [-0.395, -0.072]); kNN vs SVM (accuracy, -0.057 [-0.098, -0.021]); kNN vs SVM (mcc, -0.121 [-0.201, -0.046]); kNN vs RandomForest (accuracy, -0.086 [-0.140, -0.041]); kNN vs RandomForest (mcc, -0.189 [-0.320, -0.088]); kNN vs XGBoost (accuracy, -0.091 [-0.167, -0.015]); kNN vs XGBoost (mcc, -0.202 [-0.385, -0.025]); kNN vs VaStump (accuracy, -0.121 [-0.198, -0.051]); kNN vs VaStump (mcc, -0.270 [-0.449, -0.113]); DecisionTree vs MLP (accuracy, +0.084 [+0.028, +0.147]); DecisionTree vs MLP (mcc, +0.187 [+0.062, +0.332]); SVM vs VaStump (accuracy, -0.064 [-0.119, -0.016]); SVM vs VaStump (mcc, -0.149 [-0.286, -0.036]); MLP vs RandomForest (accuracy, -0.070 [-0.122, -0.025]); MLP vs RandomForest (mcc, -0.152 [-0.255, -0.058]); MLP vs XGBoost (accuracy, -0.075 [-0.143, -0.010]); MLP vs XGBoost (mcc, -0.165 [-0.324, -0.013]); MLP vs VaStump (accuracy, -0.105 [-0.189, -0.030]); MLP vs VaStump (mcc, -0.233 [-0.409, -0.069])
+
+C3 EPISODE-LEVEL CLUSTER BOOTSTRAP (10000 resamples of the 17 fault and 7 no-fault episodes), source: modal_balanced
+  Model                     pooled acc [95% CI]        pooled MCC [95% CI]  episodes detected (recall >= 0.5) [exact 95% CI]
+  LogisticRegression 0.853 [0.759, 0.931]      0.669 [0.471, 0.847]      13/17 [0.50, 0.93]
+  kNN                0.813 [0.724, 0.896]      0.573 [0.363, 0.768]      12/17 [0.44, 0.90]
+  DecisionTree       0.882 [0.815, 0.941]      0.726 [0.564, 0.867]      13/17 [0.50, 0.93]
+  SVM                0.856 [0.773, 0.929]      0.664 [0.462, 0.841]      12/17 [0.44, 0.90]
+  MLP                0.805 [0.685, 0.909]      0.559 [0.311, 0.791]      11/17 [0.38, 0.86]
+  RandomForest       0.887 [0.813, 0.952]      0.739 [0.557, 0.890]      13/17 [0.50, 0.93]
+  XGBoost            0.893 [0.830, 0.949]      0.752 [0.600, 0.883]      13/17 [0.50, 0.93]
+  VaStump            0.917 [0.854, 0.969]      0.809 [0.659, 0.931]      14/17 [0.57, 0.96]
+  Pairwise differences whose 95% interval excludes zero: kNN vs DecisionTree (accuracy, -0.069 [-0.127, -0.014]); kNN vs DecisionTree (mcc, -0.153 [-0.286, -0.029]); kNN vs RandomForest (accuracy, -0.074 [-0.125, -0.027]); kNN vs RandomForest (mcc, -0.166 [-0.273, -0.067]); kNN vs XGBoost (accuracy, -0.080 [-0.144, -0.021]); kNN vs XGBoost (mcc, -0.179 [-0.320, -0.046]); kNN vs VaStump (accuracy, -0.104 [-0.190, -0.026]); kNN vs VaStump (mcc, -0.235 [-0.428, -0.061]); DecisionTree vs MLP (accuracy, +0.077 [+0.007, +0.157]); DecisionTree vs MLP (mcc, +0.167 [+0.016, +0.307]); MLP vs RandomForest (accuracy, -0.082 [-0.162, -0.014]); MLP vs RandomForest (mcc, -0.180 [-0.309, -0.037]); MLP vs XGBoost (accuracy, -0.088 [-0.181, -0.011]); MLP vs XGBoost (mcc, -0.194 [-0.353, -0.026]); MLP vs VaStump (accuracy, -0.112 [-0.223, -0.024]); MLP vs VaStump (mcc, -0.250 [-0.456, -0.056])
+
+C4 PAIRWISE TESTS BY CONFIGURATION (21 pairs among the seven classifiers; Holm within metric)
+  submitted folds, nested 15-draw search | accuracy: Wilcoxon+Holm: kNN vs RandomForest (0.009); MLP vs RandomForest (0.001) | corrected t+Holm: none | smallest corrected-t p: 0.075 unadjusted, 1.000 adjusted
+  submitted folds, nested 15-draw search | mcc: Wilcoxon+Holm: none | corrected t+Holm: none | smallest corrected-t p: 0.133 unadjusted, 1.000 adjusted
+  submitted folds, fixed settings (Table 5) | accuracy: Wilcoxon+Holm: kNN vs RandomForest (0.006); MLP vs RandomForest (0.023) | corrected t+Holm: none | smallest corrected-t p: 0.067 unadjusted, 1.000 adjusted
+  submitted folds, fixed settings (Table 5) | mcc: Wilcoxon+Holm: none | corrected t+Holm: none | smallest corrected-t p: 0.117 unadjusted, 1.000 adjusted
+  two-class folds, nested exhaustive search | accuracy: Wilcoxon+Holm: kNN vs DecisionTree (0.005); kNN vs RandomForest (0.001); kNN vs XGBoost (0.002); DecisionTree vs MLP (0.015); MLP vs RandomForest (0.002); MLP vs XGBoost (0.032) | corrected t+Holm: none | smallest corrected-t p: 0.019 unadjusted, 0.404 adjusted
+  two-class folds, nested exhaustive search | mcc: Wilcoxon+Holm: kNN vs DecisionTree (0.008); kNN vs RandomForest (0.001); kNN vs XGBoost (0.003); DecisionTree vs MLP (0.020); MLP vs RandomForest (0.002); MLP vs XGBoost (0.042) | corrected t+Holm: none | smallest corrected-t p: 0.020 unadjusted, 0.418 adjusted
+  two-class folds, nested 15-draw search | accuracy: Wilcoxon+Holm: kNN vs DecisionTree (0.006); kNN vs RandomForest (0.001); kNN vs XGBoost (0.002); MLP vs RandomForest (0.006); MLP vs XGBoost (0.026) | corrected t+Holm: none | smallest corrected-t p: 0.023 unadjusted, 0.483 adjusted
+  two-class folds, nested 15-draw search | mcc: Wilcoxon+Holm: kNN vs DecisionTree (0.008); kNN vs RandomForest (0.001); kNN vs XGBoost (0.002); MLP vs RandomForest (0.006) | corrected t+Holm: none | smallest corrected-t p: 0.021 unadjusted, 0.442 adjusted
+  two-class folds, fixed settings (Table 5) | accuracy: Wilcoxon+Holm: kNN vs DecisionTree (0.008); kNN vs RandomForest (0.001); kNN vs XGBoost (0.006); MLP vs RandomForest (0.011) | corrected t+Holm: none | smallest corrected-t p: 0.008 unadjusted, 0.159 adjusted
+  two-class folds, fixed settings (Table 5) | mcc: Wilcoxon+Holm: kNN vs DecisionTree (0.016); kNN vs RandomForest (0.001); kNN vs XGBoost (0.004); MLP vs RandomForest (0.016) | corrected t+Holm: none | smallest corrected-t p: 0.012 unadjusted, 0.247 adjusted
+

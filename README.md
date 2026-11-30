@@ -176,3 +176,21 @@ python paper_figures_revision.py   # writes figures/revision/fig6..fig8 from res
 - `results/revision/`: fold composition of the main benchmark (4 of 15 binary test folds contain no no-fault episode), pooled out-of-fold metrics, per-episode data audit, a one-split threshold on PV-side voltage as a reference baseline, per-episode and per-fault-code recall for all seven classifiers, the benchmark without the cumulative energy register Eg, a fold design with both classes in every test fold, and the random-split control for all seven classifiers. `SUMMARY.txt` gives plain-language answers; `oof_predictions.npz` holds every out-of-fold prediction.
 
 XGBoost results can differ in the third decimal across processor architectures; the files here were produced on the machine described in Table VI. `results/environment_freeze.txt` lists the exact package versions.
+
+## Analyses added for the journal revision (R1)
+
+Five scripts answer the reviewers' comments. All use the binary scheme with SMOTE inside the training folds and three repeats of five episode-grouped folds.
+
+| Script | What it does | Output |
+|---|---|---|
+| `review_r1_nested.py --design main --search draw15` | Repeats the primary nested protocol with every per-fold result and prediction saved, so that the corrected resampled t-test and the Bayesian correlated t-test can be applied to the nested results | `results/review_r1/nested_main_draw15/` |
+| `review_r1_nested.py --design balanced --search exhaustive` | Confirmatory nested run: both classes in every outer test fold, and every configuration of every grid evaluated (6 to 324 per model). Also records the choice a 15-draw search makes on the same inner scores | `results/review_r1/nested_balanced_exhaustive/` |
+| `review_r1_checks.py` | Classifiers without windowed features; metrics re-weighted to field prevalence; bootstrap over the 24 episodes; one table of test outcomes by configuration | `results/review_r1/checks/` |
+| `review_r1_stream.py <raw csv>` | Full-record evaluation: features computed on the unlabeled 2,988,798-row stream, every fault row and all 18 no-fault episodes scored by a model that saw no row of the same episode. Needs the raw file `dt2_electrical_production_inverter_1_with_faults.csv` from the Zenodo record | `results/review_r1/stream/` |
+| `review_r1_irradiance.py <meteorological csv>` | Irradiance during each benchmark episode, from the companion file `dt1_solar_and_meteorological_measurement.csv`. Used only to document conditions; no classifier uses it | `results/review_r1/checks/C5_irradiance_by_episode.csv` |
+
+`bash start_review_r1.sh` runs the first four in order (about 1 hour on a laptop with 6 jobs). Each output folder has a `SUMMARY.txt`.
+
+### Platform sensitivity
+
+The results in `results/review_r1/` were produced on macOS (arm64), like every other result in this repository. `results/review_r1_cloud_check/` holds the same analyses run with the same code, seeds and library versions on Linux (x86-64). Runs with fixed hyperparameters agree to the third decimal for six of the seven classifiers. The nested searches do not: near-ties between configurations in the inner loop are decided by the last digits of the inner scores, so different configurations are selected in many folds, fold-mean accuracy differs by up to 0.018 (original folds) and 0.045 (two-class folds), and the order among the leading classifiers changes. The outcomes of all statistical tests are the same on both platforms. `python review_r1_compare.py` lists the differences.
