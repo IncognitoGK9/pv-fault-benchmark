@@ -1,0 +1,197 @@
+{
+ "field_prevalence": 0.028276919350186933,
+ "metrics": {
+  "LogisticRegression": {
+   "benchmark_32.7pct": {
+    "recall": 0.7808333333333334,
+    "specificity": 0.8756666666666667,
+    "balanced_accuracy": 0.82825,
+    "accuracy": 0.8446634615384616,
+    "precision": 0.7531086000661907,
+    "f1": 0.7667204158744675,
+    "mcc": 0.650582376388939,
+    "false_alarms_per_1000_readings": 83.68589743589742,
+    "missed_fault_readings_per_1000": 71.65064102564102
+   },
+   "field_2.83pct": {
+    "recall": 0.7808333333333334,
+    "specificity": 0.8756666666666667,
+    "balanced_accuracy": 0.82825,
+    "accuracy": 0.8729850721482907,
+    "precision": 0.1545136774656862,
+    "f1": 0.25797790216501276,
+    "mcc": 0.3109523241578849,
+    "false_alarms_per_1000_readings": 120.81756969412672,
+    "missed_fault_readings_per_1000": 6.197358157582634
+   }
+  },
+  "kNN": {
+   "benchmark_32.7pct": {
+    "recall": 0.7049509803921569,
+    "specificity": 0.8366190476190476,
+    "balanced_accuracy": 0.7707850140056023,
+    "accuracy": 0.7935737179487179,
+    "precision": 0.6769759450171821,
+    "f1": 0.6906803064140431,
+    "mcc": 0.5361231618493274,
+    "false_alarms_per_1000_readings": 109.96794871794874,
+    "missed_fault_readings_per_1000": 96.45833333333333
+   },
+   "field_2.83pct": {
+    "recall": 0.7049509803921569,
+    "specificity": 0.8366190476190476,
+    "balanced_accuracy": 0.7707850140056023,
+    "accuracy": 0.8328958803010778,
+    "precision": 0.11155239327042159,
+    "f1": 0.19262374544351324,
+    "mcc": 0.23433308127682223,
+    "false_alarms_per_1000_readings": 158.7610423671195,
+    "missed_fault_readings_per_1000": 8.343077331802702
+   }
+  },
+  "DecisionTree": {
+   "benchmark_32.7pct": {
+    "recall": 0.7816666666666666,
+    "specificity": 0.8908333333333334,
+    "balanced_accuracy": 0.8362499999999999,
+    "accuracy": 0.8551442307692307,
+    "precision": 0.7766791680872828,
+    "f1": 0.7791649361119933,
+    "mcc": 0.6713989719685368,
+    "false_alarms_per_1000_readings": 73.47756410256409,
+    "missed_fault_readings_per_1000": 71.37820512820514
+   },
+   "field_2.83pct": {
+    "recall": 0.7816666666666666,
+    "specificity": 0.8908333333333334,
+    "balanced_accuracy": 0.8362499999999999,
+    "accuracy": 0.8877464363042713,
+    "precision": 0.1724342807532202,
+    "f1": 0.2825406049955765,
+    "mcc": 0.3334662331950611,
+    "false_alarms_per_1000_readings": 106.07976963760456,
+    "missed_fault_readings_per_1000": 6.173794058124148
+   }
+  },
+  "SVM": {
+   "benchmark_32.7pct": {
+    "recall": 0.6852941176470588,
+    "specificity": 0.8939523809523809,
+    "balanced_accuracy": 0.7896232492997199,
+    "accuracy": 0.8257371794871795,
+    "precision": 0.7583812520342845,
+    "f1": 0.7199876396971725,
+    "mcc": 0.5955728296946735,
+    "false_alarms_per_1000_readings": 71.37820512820514,
+    "missed_fault_readings_per_1000": 102.88461538461539
+   },
+   "field_2.83pct": {
+    "recall": 0.6852941176470588,
+    "specificity": 0.8939523809523809,
+    "balanced_accuracy": 0.7896232492997199,
+    "accuracy": 0.8880521680691463,
+    "precision": 0.15828222758403568,
+    "f1": 0.25716671669283897,
+    "mcc": 0.29293455611196734,
+    "false_alarms_per_1000_readings": 103.04891907653018,
+    "missed_fault_readings_per_1000": 8.898912854323534
+   }
+  },
+  "MLP": {
+   "benchmark_32.7pct": {
+    "recall": 0.7100980392156863,
+    "specificity": 0.8302619047619048,
+    "balanced_accuracy": 0.7701799719887955,
+    "accuracy": 0.7909775641025641,
+    "precision": 0.6701827434651862,
+    "f1": 0.6895632512198024,
+    "mcc": 0.5327151201759541,
+    "false_alarms_per_1000_readings": 114.24679487179489,
+    "missed_fault_readings_per_1000": 94.77564102564102
+   },
+   "field_2.83pct": {
+    "recall": 0.7100980392156863,
+    "specificity": 0.8302619047619048,
+    "balanced_accuracy": 0.7701799719887955,
+    "accuracy": 0.8268640408270477,
+    "precision": 0.1085267683580411,
+    "f1": 0.18827830454312086,
+    "mcc": 0.23066920926174964,
+    "false_alarms_per_1000_readings": 164.93842480839328,
+    "missed_fault_readings_per_1000": 8.197534364559093
+   }
+  },
+  "RandomForest": {
+   "benchmark_32.7pct": {
+    "recall": 0.7536274509803922,
+    "specificity": 0.9333095238095238,
+    "balanced_accuracy": 0.843468487394958,
+    "accuracy": 0.8745673076923077,
+    "precision": 0.8458872077028885,
+    "f1": 0.797096565132858,
+    "mcc": 0.7092273769925678,
+    "false_alarms_per_1000_readings": 44.88782051282052,
+    "missed_fault_readings_per_1000": 80.54487179487178
+   },
+   "field_2.83pct": {
+    "recall": 0.7536274509803922,
+    "specificity": 0.9333095238095238,
+    "balanced_accuracy": 0.843468487394958,
+    "accuracy": 0.9282286683274601,
+    "precision": 0.24746302138881893,
+    "f1": 0.3725835599649597,
+    "mcc": 0.4059001051865046,
+    "false_alarms_per_1000_readings": 64.80467497381254,
+    "missed_fault_readings_per_1000": 6.9666566987274265
+   }
+  },
+  "XGBoost": {
+   "benchmark_32.7pct": {
+    "recall": 0.7606372549019608,
+    "specificity": 0.9280714285714285,
+    "balanced_accuracy": 0.8443543417366947,
+    "accuracy": 0.8733333333333333,
+    "precision": 0.8370374366166792,
+    "f1": 0.7970106322872258,
+    "mcc": 0.7069677997968964,
+    "false_alarms_per_1000_readings": 48.41346153846156,
+    "missed_fault_readings_per_1000": 78.25320512820514
+   },
+   "field_2.83pct": {
+    "recall": 0.7606372549019608,
+    "specificity": 0.9280714285714285,
+    "balanced_accuracy": 0.8443543417366947,
+    "accuracy": 0.9233369059461117,
+    "precision": 0.235314458042809,
+    "f1": 0.35943297466741875,
+    "mcc": 0.39614730842670365,
+    "false_alarms_per_1000_readings": 69.89465301531158,
+    "missed_fault_readings_per_1000": 6.768441038576608
+   }
+  },
+  "VaThreshold": {
+   "benchmark_32.7pct": {
+    "recall": 0.8094117647058824,
+    "specificity": 0.9595476190476191,
+    "balanced_accuracy": 0.8844796918767508,
+    "accuracy": 0.9104647435897437,
+    "precision": 0.9067047388940752,
+    "f1": 0.8553003030224549,
+    "mcc": 0.7934492354955186,
+    "false_alarms_per_1000_readings": 27.227564102564074,
+    "missed_fault_readings_per_1000": 62.3076923076923
+   },
+   "field_2.83pct": {
+    "recall": 0.8094117647058824,
+    "specificity": 0.9595476190476191,
+    "balanced_accuracy": 0.8844796918767508,
+    "accuracy": 0.9553022396028263,
+    "precision": 0.36799157005046823,
+    "f1": 0.505955261580902,
+    "mcc": 0.5277798933728605,
+    "false_alarms_per_1000_readings": 39.3085122386674,
+    "missed_fault_readings_per_1000": 5.389248158506215
+   }
+  }
+ }
+}
